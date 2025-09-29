@@ -4,7 +4,6 @@ import 'package:flutter/material.dart';
 // ✅ إضافة الـ imports دي عشان يشوف الشاشات الجديدة
 import 'sign_up_screen.dart'; 
 import 'sign_in_screen.dart';
-// ... كود الـ class بتاع WelcomeScreen
 
 class WelcomeScreen extends StatelessWidget {
   const WelcomeScreen({super.key});
